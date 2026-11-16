@@ -23,10 +23,10 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-<!--        <activity-->
-<!--            android:name=".MainActivity"-->
-<!--            android:exported="false"-->
-<!--            android:windowSoftInputMode="adjustResize" />-->
+        <!-- <activity -->
+        <!-- android:name=".MainActivity" -->
+        <!-- android:exported="false" -->
+        <!-- android:windowSoftInputMode="adjustResize" /> -->
         <activity
             android:name=".Home.pertemuan5.LimaActivity"
             android:exported="false"
@@ -61,6 +61,10 @@
             android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".Home.pertemuan10.TenthActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Note.NoteFormActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
     </application>
