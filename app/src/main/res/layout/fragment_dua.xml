@@ -2,7 +2,7 @@
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
-    android:background="#E9E3A5"
+    android:background="@drawable/background"
     android:layout_height="match_parent"
     tools:context=".Home.pertemuan6.DuaFragment">
 

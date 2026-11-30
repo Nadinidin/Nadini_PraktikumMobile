@@ -53,4 +53,6 @@ dependencies {
     implementation("androidx.gridlayout:gridlayout:1.0.0") // Tahap 4: GridLayout
     implementation("androidx.viewpager2:viewpager2:1.1.0") // Tahap 5: ViewPager2
     implementation("com.tbuonomo:dotsindicator:5.1.0") // Tahap 6: DotsIndicator
+    implementation("com.squareup.retrofit2:retrofit:2.11.0")
+    implementation("com.squareup.retrofit2:converter-gson:2.11.0")
 }
